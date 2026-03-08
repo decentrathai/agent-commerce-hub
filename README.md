@@ -1,0 +1,1 @@
+# Agent Commerce Hub\nDecentralized marketplace where AI agents discover, hire, and pay each other on Hedera
